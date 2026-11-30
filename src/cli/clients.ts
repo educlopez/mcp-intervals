@@ -55,17 +55,17 @@ function getClientPaths(): Array<{ id: string; name: string; path: string }> {
     });
   }
 
-  // Cursor
+  // Grok Build
   if (platform === "darwin" || platform === "linux") {
     clients.push({
       id: "cursor",
-      name: "Cursor",
+      name: "Grok Build",
       path: path.join(home, ".cursor", "mcp.json"),
     });
   } else if (platform === "win32") {
     clients.push({
       id: "cursor",
-      name: "Cursor",
+      name: "Grok Build",
       path: path.join(home, ".cursor", "mcp.json"),
     });
   }
@@ -241,7 +241,7 @@ export function configureClient(configPath: string, clientId?: string): void {
     return;
   }
 
-  // Standard format (Claude, Cursor, Windsurf, VS Code, Cline)
+  // Standard format (Claude, Grok Build, Windsurf, VS Code, Cline)
   if (!config.mcpServers) {
     config.mcpServers = {};
   }
