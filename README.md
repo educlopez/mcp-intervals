@@ -16,7 +16,7 @@ npx mcp-intervals init
 This will:
 1. Detect your shell (zsh, bash, or PowerShell)
 2. Store your API token securely in your shell profile (not in config files)
-3. Detect installed MCP clients (Claude Code, Claude Desktop, Cursor, Windsurf)
+3. Detect installed MCP clients (Claude Code, Claude Desktop, Grok Build, Windsurf)
 4. Configure the selected clients
 
 ### Security
@@ -74,7 +74,7 @@ claude mcp add intervals --scope user -- npx -y mcp-intervals
 ```
 
 <details>
-<summary><strong>Cursor</strong></summary>
+<summary><strong>Grok Build</strong></summary>
 
 Add to `~/.cursor/mcp.json`:
 

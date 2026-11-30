@@ -188,7 +188,7 @@ async function main() {
   }
 
   if (detectedClients.length === 0) {
-    p.cancel("No MCP clients detected. Install Claude Code, Claude Desktop, Cursor, or Windsurf first.");
+    p.cancel("No MCP clients detected. Install Claude Code, Claude Desktop, Grok Build, or Windsurf first.");
     process.exit(1);
   }
 
